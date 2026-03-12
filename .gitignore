@@ -1,0 +1,30 @@
+# Virtual muhit
+venv/
+env/
+ENV/
+.venv/
+
+# Python uchun keshlangan fayllar
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testlar va database keshlari
+.pytest_cache/
+.coverage
+htmlcov/
+*.db
+*.sqlite3
+test.db
+
+# Atrof-muhit o'zgaruvchilari (maxfiy ma'lumotlar)
+.env
+.env.local
+
+# IDE (VS Code, Pycharm) sozlamalari
+.vscode/
+.idea/
+
+# OS fayllari
+.DS_Store
+Thumbs.db
